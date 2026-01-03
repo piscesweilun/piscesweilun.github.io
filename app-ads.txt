@@ -1,0 +1,12 @@
+# SensorDeck App Ads Certification File
+# Format: Advertising System Operator Domain, Publisher Account ID, Account Type, Certification Authority
+# For more information, see: https://iabtechlab.com/ads-txt-aboutads-cert/
+
+# Direct sales contact information
+contact=piscesweilun.studio@gmail.com
+
+# Authorized sellers
+google.com, pub-7972409922769698, DIRECT, f08c47fec0942fa0
+
+# Resellers are not authorized for this app
+# Please contact our direct sales team for partnership opportunities
